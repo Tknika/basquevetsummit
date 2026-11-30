@@ -233,7 +233,9 @@
           <li class="flex flex-col items-center">
             <p class="font-display text-sm tracking-widest uppercase sm:text-base">{{ $t.audience }}</p>
             <p class="mt-1 max-w-xs text-base font-semibold" aria-hidden="true">{{ $t.title }}</p>
-            {{ partial "youth-register" (dict "r" . "for" $t.title "class" "mt-5") }}
+            {{- /* Its level, as on its ticket (EQF 4; EQF 5 · EQF 6 · Erasmus+ BIP), right above the button (asked in November 2026) */ -}}
+            {{ with $t.level }}<p class="mt-4 text-sm font-bold tracking-widest uppercase">{{ . }}</p>{{ end }}
+            {{ partial "youth-register" (dict "r" . "for" $t.title "class" "mt-3") }}
           </li>
         {{ end }}{{ end }}
       </ul>
