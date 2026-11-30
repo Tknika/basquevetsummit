@@ -6,12 +6,15 @@
 {{/* A full-screen photo of the Kursaal against the sky, framed high (object-position 45% 20%) so that on wide, short screens the building stays below the title, with the title in the sky and the menu over it (the header is transparent on the home). A leaning cube, the brand shape, is bitten out of its lower left corner for the dates, with two small shards in pink and lime on its edge (.shape-hero in main.css). */}}
 {{- /* A white strip behind the fixed menu (header-home), under the first photo: the photo hides it while it is at the top, so the menu looks transparent there, and it shows as soon as the photo scrolls away. Works in every browser; where scroll-driven animations exist, the menu turns white even sooner (main.css). */ -}}
 <div class="fixed inset-x-0 top-0 z-40 h-[4.6rem] border-b border-nobility/10 bg-white/90 backdrop-blur lg:h-18" aria-hidden="true"></div>
-<section class="relative isolate z-[45] {{ if eq $v 3 }}text-azure {{ end }}h-[88svh] min-h-[560px] lg:h-svh lg:min-h-[680px]">
-  <img src="{{ printf "images/%s.jpg" $sky | relURL }}" srcset="{{ printf "images/%s-1200.jpg" $sky | relURL }} 1200w, {{ printf "images/%s.jpg" $sky | relURL }} 2400w" sizes="100vw" alt="{{ $alt }}" width="2400" height="1590" fetchpriority="high" class="shape-hero absolute inset-0 -z-10 size-full object-cover {{ if .frameLow }}object-[45%_100%]{{ else if .flipped }}object-[55%_20%]{{ else if eq .frameY "30%" }}object-[45%_30%]{{ else }}object-[45%_20%]{{ end }}">
+<section class="relative isolate z-[45] {{ if eq $v 3 }}text-azure {{ end }}h-[88svh] min-h-[44rem] lg:h-svh lg:min-h-[680px]">
+  {{- /* On phones the photo fills the section's height, so the building always starts about halfway down, under the title (asked in November 2026: the title ran over it). With the flat azure sky, the photo starts lower there and a strip of the same azure (#126ab4, the sky's exact colour) fills the top. */ -}}
+  {{ $low := eq $sky "kursaal-sky-azure" }}
+  {{ if $low }}<div class="absolute inset-x-0 top-0 -z-10 h-24 bg-azure lg:hidden" aria-hidden="true"></div>{{ end }}
+  <img src="{{ printf "images/%s.jpg" $sky | relURL }}" srcset="{{ printf "images/%s-1200.jpg" $sky | relURL }} 1200w, {{ printf "images/%s.jpg" $sky | relURL }} 2400w" sizes="100vw" alt="{{ $alt }}" width="2400" height="1590" fetchpriority="high" class="shape-hero absolute inset-x-0 bottom-0 {{ if $low }}h-[calc(100%-5rem)] lg:h-full{{ else }}h-full{{ end }} -z-10 w-full object-cover {{ if .frameLow }}object-[45%_100%]{{ else if .flipped }}object-[55%_20%]{{ else if eq .frameY "30%" }}object-[45%_30%]{{ else }}object-[45%_20%]{{ end }}">
 
   <div class="container-wide pt-24 lg:pt-32">
     {{ partial "summit-label.html" (dict "class" "mb-4 lg:mb-6") }}
-    <h1 class="max-w-[16ch] {{ if .light }}text-deep{{ else }}text-white{{ end }} font-sans text-5xl leading-[0.95] font-semibold tracking-[-0.035em] text-balance sm:text-7xl lg:text-[clamp(4.5rem,min(7vw,10svh),8.5rem)]">{{ site.Title }}</h1>
+    <h1 class="max-w-[16ch] {{ if .light }}text-deep{{ else }}text-white{{ end }} font-sans text-[2.5rem] leading-[0.95] font-semibold tracking-[-0.035em] text-balance sm:text-7xl lg:text-[clamp(4.5rem,min(7vw,10svh),8.5rem)]">{{ site.Title }}</h1>
     {{- /* The subtitle under the title (`subtitle` in hugo.toml), in Krona One like the dates */}}
     {{ with site.Params.subtitle }}<p class="mt-4 {{ if $.light }}text-deep{{ else }}text-white{{ end }} font-display text-lg sm:text-xl lg:mt-5 lg:text-[clamp(1.25rem,min(2vw,3svh),2rem)]">{{ . }}</p>{{ end }}
   </div>
