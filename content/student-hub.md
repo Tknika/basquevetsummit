@@ -12,11 +12,6 @@ photo:
   image: "images/youth-camp-santurtzi.jpg"
   alt: "A large group of students posing in front of CIFP Santurtzi LHII"
 intro: "Two international programmes for students, alongside the conference: a skills competition for VET students and an Erasmus+ Blended Intensive Programme for higher education students."
-# The registration form, on another site: one button for both programmes, in the opening and at the end of the page (asked in November 2026).
-# While `url` is empty the button is shown but does nothing; set it and the button goes live (opens in a new tab).
-registration:
-  label: "Register"
-  url: ""
 topics: ["Skills competition", "International teams", "Democratic culture", "Global citizenship", "Challenge-based learning", "Erasmus+", "Teamwork", "Active citizenship"]
 # The two programmes, from the organisers' Word files (November 2026), in their words (only trimmed).
 # Each one: id (its anchor), title, subtitle, audience and level (on its ticket), dates, intro (paragraphs), hosts (the places that host it, with a heading),
@@ -29,6 +24,10 @@ tracks:
     audience: "VET students"
     level: "EQF 4"
     dates: "10-13 May"
+    # Its own registration form, on another site (two registrations since November 2026): set url when it exists; while empty the button shows but does nothing
+    registration:
+      label: "Register"
+      url: ""
     photo:
       image: "images/youth-camp-awards.jpg"
       alt: "Students with their awards on stage after a skills competition"
@@ -99,8 +98,12 @@ tracks:
     title: "Global Citizenship in Action"
     subtitle: "Erasmus+ Blended Intensive Programme (BIP)"
     audience: "Higher education students"
-    level: "Erasmus+ BIP"
+    level: "EQF 5 · EQF 6 · Erasmus+ BIP"  # EQF 5 and 6 asked in November 2026
     dates: "10-14 May"
+    # Its own registration form, on another site (two registrations since November 2026): set url when it exists; while empty the button shows but does nothing
+    registration:
+      label: "Register"
+      url: ""
     # What it is about, shown visually as for the Skills Competition (asked in November 2026): a short lead, key figures and three points.
     # Every fact comes from the four paragraphs of the organisers' Word file.
     lead: "Higher education students from different European countries explore democratic culture and global citizenship in international teams, through practical, participatory and collaborative learning."
