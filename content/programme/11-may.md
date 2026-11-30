@@ -1,6 +1,7 @@
 ---
 title: "11 May"
-header_image: "images/tknika-tk-light.jpg"
+# Tknika's immersive space, people around its interactive tables (from the organisers, November 2026; original in _originals/tknika-immersive-space.jpg)
+header_image: "images/tknika-immersive-space.jpg"
 weight: 1
 weekday: "Tuesday"
 headline: "Activities at other venues"
