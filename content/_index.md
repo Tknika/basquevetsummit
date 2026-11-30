@@ -34,7 +34,7 @@ registration:
   - group: "Registration"
     items:
       - name: "International Guest Partners"
-        url: ""
+        url: "https://galdetegiak.tknika.eus/index.php/471127?lang=en"
       # In Basque, as the organisers asked (November 2026): the schools of FP Euskadi.
       - name: "FP Euskadi IKASTETXEAK"
         lang: "eu"
