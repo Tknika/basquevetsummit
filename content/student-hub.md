@@ -9,8 +9,9 @@ highlight: true
 menus: main
 dates: "10-14 May"
 photo:
-  image: "images/youth-camp-santurtzi.jpg"
-  alt: "A large group of students posing in front of CIFP Santurtzi LHII"
+  # Students at a talk in a VET workshop with collaborative robots, from the organisers (November 2026; original in _originals/student-hub-robotics-class.jpg)
+  image: "images/student-hub-robotics-class.jpg"
+  alt: "Students listening to a talk in a VET workshop, with collaborative robot arms in the foreground"
 intro: "Two international programmes for students, alongside the conference: a skills competition for VET students and an Erasmus+ Blended Intensive Programme for higher education students."
 topics: ["Skills competition", "International teams", "Democratic culture", "Global citizenship", "Challenge-based learning", "Erasmus+", "Teamwork", "Active citizenship"]
 # The two programmes, from the organisers' Word files (November 2026), in their words (only trimmed).
