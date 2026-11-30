@@ -105,7 +105,7 @@ tracks:
     # Its own registration form, on another site (two registrations since November 2026): set url when it exists; while empty the button shows but does nothing
     registration:
       label: "Register"
-      url: ""
+      url: "https://galdetegiak.tknika.eus/index.php/442161?lang=en"
     # What it is about, shown visually as for the Skills Competition (asked in November 2026): a short lead, key figures and three points.
     # Every fact comes from the four paragraphs of the organisers' Word file.
     lead: "Higher education students from different European countries explore democratic culture and global citizenship in international teams, through practical, participatory and collaborative learning."
