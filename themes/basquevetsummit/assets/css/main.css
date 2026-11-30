@@ -2,6 +2,9 @@
 /* Classes used in rendered pages are collected by Hugo (build.buildStats) */
 @source "hugo_stats.json";
 
+/* hover: on every pointer. By default Tailwind v4 only applies hover: (and group-hover:) where the browser reports (hover: hover), and Chrome on Windows laptops with a touchscreen reports none even with a mouse: the submenus never opened on hover there (November 2026). */
+@custom-variant hover (&:hover);
+
 @font-face {
   font-family: "Krona One";
   src: url("../fonts/krona-one-latin-400-normal.woff2") format("woff2");
