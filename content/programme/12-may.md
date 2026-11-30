@@ -11,7 +11,7 @@ menus:
   main:
     parent: programme
 morning:
-  pending: true  # shows a "Pending · Not final yet" tag by the Morning heading and on its button in the programme (_partials/pending.html): remove it when the 2027 morning arrives
+  # Not pending any more (its "Pending" mark was removed in November 2026, as asked; 11 and 13 May's were removed before)
   time: "8.30-13.15"
   conference:
     title: "Conference: “Global Challenges, Local Solutions — Connecting TVET Ecosystems Worldwide”"
