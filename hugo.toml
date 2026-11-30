@@ -1,4 +1,4 @@
-baseURL = "https://tknika.github.io/basquevetsummit/"
+baseURL = "https://basquevetsummit.fpeuskadi.eus/"  # the production domain (asked in November 2026); until then https://tknika.github.io/basquevetsummit/. The Pages workflow builds with the address GitHub gives it, so the site follows the domain set in the repository's Pages settings.
 title = "UNESCO-UNEVOC Anniversary Conference & Open Days 2027"
 theme = "basquevetsummit"
 

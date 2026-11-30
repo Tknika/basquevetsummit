@@ -11,7 +11,7 @@ npm ci
 hugo server
 ```
 
-The site opens at <http://localhost:1313/basquevetsummit/>.
+The site opens at <http://localhost:1313/>.
 
 ## Where things are
 
