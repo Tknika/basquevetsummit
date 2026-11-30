@@ -16,7 +16,7 @@ figures:
   - count: workshops
     label: "workshops on advanced manufacturing"
     hidden: true
-  - number: "Many"
+  - number: 6  # the six schools of the Networking in schools option on 11 May (asked in November 2026; until then "Many")
     label: "VET schools to visit"
   - number: 5
     label: "companies and research centres to visit"
