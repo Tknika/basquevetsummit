@@ -1,10 +1,16 @@
 {{- /* A registration button (`registration` in each programme: two registrations since November 2026, one per programme, each a form on another site). A dark sticker with a hard pink shadow, turning pink on hover; it says that it leaves the site (the external icon, and "for <programme> (opens in a new tab)" for screen readers). While `url` is empty it is shown, with the same hover, but does nothing, like the other forms on the site. Takes r (the registration), for (the programme's title), size ("sm" on the tickets) and class. */ -}}
 {{ define "partials/youth-register" }}
   {{ with .r }}
+    {{- /* soon: true, disabled (asked in November 2026 for the Skills Competition, whose form is not ready): a faded pill with a dashed line and a pink "Soon" tag, not a link and not focusable, no hover. Remove it when url is set. */ -}}
+    {{ if .soon }}
+    {{ $size := cond (eq $.size "sm") "px-6 py-3 text-base" "px-8 py-4 text-lg sm:text-xl" }}
+    <span class="relative z-10 inline-flex cursor-not-allowed items-center gap-3 rounded-full border-2 border-dashed border-nobility/40 {{ $size }} font-display text-nobility/70 uppercase select-none {{ $.class }}">{{ .label }}<span class="sr-only"> for {{ $.for | default "the Student Hub" }} (not available yet)</span><span class="rounded-full bg-pink px-2 py-0.5 font-display text-[0.6rem] tracking-widest text-night" aria-hidden="true">Soon</span></span>
+    {{ else }}
     {{ $size := cond (eq $.size "sm") "px-6 py-3 text-base" "px-8 py-4 text-lg sm:text-xl" }}
     {{ $class := printf "group/register relative z-10 inline-flex items-center gap-3 rounded-full bg-nobility %s font-display text-lime uppercase no-underline shadow-[5px_5px_0_var(--color-pink)] transition hover:-translate-y-0.5 hover:bg-pink hover:text-night hover:shadow-[5px_5px_0_var(--color-nobility)] motion-reduce:transition-none %s" $size $.class }}
     {{ $inner := printf `%s<span class="sr-only"> for %s (opens in a new tab)</span>%s` .label ($.for | default "the Student Hub") (partial "icon.html" (dict "name" "external" "class" "size-5 shrink-0")) }}
     {{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener" class="{{ $class }}">{{ $inner | safeHTML }}</a>{{ else }}<span role="link" aria-disabled="true" class="{{ $class }} cursor-pointer">{{ $inner | safeHTML }}</span>{{ end }}
+    {{ end }}
   {{ end }}
 {{ end }}
 
