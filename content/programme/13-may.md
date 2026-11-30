@@ -4,8 +4,7 @@ title: "13 May"
 header_image: "images/round-tables-bilbao.jpg"
 weight: 3
 weekday: "Thursday"
-headline: "Activities at other venues"
-home_headline: ""  # nothing under the day on the home (asked in November 2026)
+# No headline ("Activities at other venues" was removed in November 2026, as asked): nothing under the day's name, here, on the programme or on the home
 parts: ["Morning", "Afternoon"]
 layout: day
 menus:
