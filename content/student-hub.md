@@ -30,8 +30,9 @@ tracks:
       label: "Register"
       url: ""
     photo:
-      image: "images/youth-camp-awards.jpg"
-      alt: "Students with their awards on stage after a skills competition"
+      # A team of students programming a small robot car on a laptop, from the organisers (November 2026; original in _originals/student-hub-team-robot-car.jpg)
+      image: "images/student-hub-team-robot-car.jpg"
+      alt: "A team of students gathered round a laptop, programming a small robot car"
     # What it is about, shown visually (asked in November 2026: the five paragraphs of the Word file were too long to read):
     # a short lead, four key figures and three points on how it works. Every fact comes from those paragraphs.
     lead: "EQF Level 4 VET students from different European countries, including the Basque Country, compete in international teams to show their professional and transversal skills."
