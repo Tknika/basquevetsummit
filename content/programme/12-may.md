@@ -34,7 +34,7 @@ morning:
       - time: "11.45-12.45"
         tba: true
         title: "Conference sessions"
-      # The closing (12.45-13.15, Jon Labaka, Basque Government) was removed in November 2026, as asked
+      # The closing (12.45-13.15) was removed in November 2026, as asked
 lunch: "13.15-14.30"
 afternoon_time: "14.30-16.30"
 # Call for workshops (draft calendar: "Call for all participants to submit and present your workshop"), shown by the call-for-workshops shortcode.

@@ -47,7 +47,6 @@ morning:
           title: "Registration"
         - time: "9.30-9.50"
           title: "Welcome"
-          people: "Jon Labaka, Basque Government"
         - time: "9.50-11.00"
           title: "Round tables"
         - time: "11.00-11.30"
@@ -57,7 +56,9 @@ morning:
           title: "Round tables"
         - time: "13.00-13.15"
           title: "Award ceremony: Student Hub Skills Competition"
-        # The closing (13.15-13.30, Jon Labaka, Basque Government) was removed in November 2026, as asked
+        # The welcome and the closing name no speaker (removed in November 2026, as asked)
+        - time: "13.15-13.30"
+          title: "Closing"
 # The lunch band after the morning: `lunch` is its time, `lunch_title` its name (Lunch when empty).
 lunch: "13.30-14.30"
 lunch_title: "Networking lunch"

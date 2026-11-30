@@ -60,7 +60,7 @@ editions:
   - year: 2019
     name: "FP Euskadi 2019"
     videos:
-      - title: "Jon Labaka: technology and smart systems"
+      - title: "Technology and smart systems"
         url: "https://www.youtube.com/watch?v=2--ocpoZM_0&list=PLOYSs5_FlYNscXZYNyB9ysWaq9_NVrk3I"
         image: "images/past/2019-fp-euskadi.jpg"
         lang: "In English"
