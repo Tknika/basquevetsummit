@@ -25,10 +25,10 @@ tracks:
     audience: "VET students"
     level: "EQF 4"
     dates: "10-13 May"
-    # Its own registration form, on another site (two registrations since November 2026): set url when it exists; while empty the button shows but does nothing
-    registration:
-      label: "Register"
-      url: ""
+    # Its own registration form, on another site (two registrations since November 2026). Hidden until the form exists (asked in November 2026: no button in the ticket nor in the closing band): uncomment and set url then.
+    # registration:
+    #   label: "Register"
+    #   url: ""
     photo:
       # A team of students programming a small robot car on a laptop, from the organisers (November 2026; original in _originals/student-hub-team-robot-car.jpg)
       image: "images/student-hub-team-robot-car.jpg"
