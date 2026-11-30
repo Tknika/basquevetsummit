@@ -7,6 +7,8 @@ menus: main
 # _partials/icon.html), then past editions in short (the past-editions shortcode, a link to the page with the videos) and, at the end of the page, the media contact (a band of its own, by the press-contact shortcode).
 press:
   - title: "Press kit"
+    # Hidden for now (asked in November 2026: it will be published later); the PDF stays at press/press-kit.pdf. Remove hidden to show the card again (see HIDDEN.md).
+    hidden: true
     icon: "document"
     # A draft: a "Pending" tag (_partials/pending.html); remove it when the 2027 press kit is ready
     pending: true

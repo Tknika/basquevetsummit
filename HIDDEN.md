@@ -28,3 +28,7 @@ The afternoon shows the call for workshops instead. The 2026 version is kept in 
 ## 5. The conference sessions on the morning of 12 May (hidden November 2026)
 
 The 2027 programme is unknown, so the morning shows only registration, the coffee break and lunch (the closing was removed in November 2026, as asked), with the rest as "To be announced" slots (`tba: true` in `content/programme/12-may.md`). The 2026 talks, speakers and panel are kept in `archive/12-may-morning-2026.md`: replace the `tba` slots with the 2027 sessions when they arrive.
+
+## 6. The press kit card in the press area (hidden November 2026)
+
+The press kit will be published later, so its card is left out of the downloads (`hidden: true` on it in `content/press-area.md`; the `press-cards` shortcode skips it and shows the other two in two columns). The PDF itself stays published at `press/press-kit.pdf`, so a direct link to it still works. Delete `hidden: true` to show the card again, and remove its `pending: true` once the press kit is final.

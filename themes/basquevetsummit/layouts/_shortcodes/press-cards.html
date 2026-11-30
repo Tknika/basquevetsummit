@@ -1,9 +1,11 @@
 {{- /* Press area, the downloads: the documents side by side (one column on small screens), from `press` in the page's front matter.
   Each item: title, icon (a name from _partials/icon.html), text, file (a path under static/, downloaded by a "Download" button) and size (its format and weight, shown beside it).
+  hidden: true leaves a document out of the page (its file stays published at its address).
   pending: true puts a "Pending" tag beside the icon and hazard tape across the card's top (_partials/pending.html), for a document that is not final yet.
   The media contact is not a download: it has its own band (the press-contact shortcode). */ -}}
-{{ with .Page.Params.press }}
-  <div class="not-prose prose-wide my-8 grid gap-3 lg:grid-cols-3">
+{{ with where .Page.Params.press "hidden" "!=" true }}
+  {{- /* As many columns as documents shown: lg:grid-cols-2 or lg:grid-cols-3 */ -}}
+  <div class="not-prose prose-wide my-8 grid gap-3 {{ if eq (len .) 2 }}lg:grid-cols-2{{ else }}lg:grid-cols-3{{ end }}">
     {{ range $item := . }}
       <section class="flex flex-col bg-haze p-6 lg:p-8{{ if .pending }} relative{{ end }}">
         {{ if .pending }}<span class="pending-tape absolute inset-x-0 top-0 h-3" aria-hidden="true"></span>{{ end }}
