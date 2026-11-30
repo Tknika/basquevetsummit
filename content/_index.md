@@ -30,7 +30,7 @@ registration:
   - group: "Call for workshops"
     items:
       - name: "Propose a workshop"
-        url: ""
+        url: "https://galdetegiak.tknika.eus/index.php/471128?lang=en"
   - group: "Registration"
     items:
       - name: "International Guest Partners"

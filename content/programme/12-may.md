@@ -49,7 +49,7 @@ call:
   image: "images/workshop-call-hand.jpg"
   alt: "An open hand held out, in black and white"
   button: "Propose a workshop"
-  url: ""
+  url: "https://galdetegiak.tknika.eus/index.php/471128?lang=en"
   why_title: "Why run a workshop"
   why:
     - title: "Share what works"
