@@ -53,13 +53,7 @@ morning:
       # Tknika's logo in place of the photo of its auditorium (asked in November 2026), monochrome in UNEVOC azure like the schools' logos (the lime "Tk" paler)
       logo: "images/logo-tknika-azure.png"
       alt: "Tknika, the Basque VET Applied Research Centre"
-      groups:
-        - title: "Projects"
-          items:
-            - "Smart Home"
-            - "Immersive Spaces"
-            - "Industry 5.0"
-            - "BIO Laboratories"
+      # Its list of projects (Smart Home, Immersive Spaces, Industry 5.0, BIO Laboratories) was removed in November 2026, as asked
 # From the draft calendar (Draft_UnescoAnniversary_conference_): "Discover San Sebastian"; its two activities came from the organisers in November 2026
 afternoon:
   eyebrow: "Discover"

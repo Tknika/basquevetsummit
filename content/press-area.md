@@ -16,7 +16,7 @@ press:
   # The same PDF as on the About page
   - title: "Concept note"
     icon: "bulb"
-    text: "Global Challenges, Local Solutions — Connecting TVET Ecosystems Worldwide: the idea behind the congress and who it is for."
+    text: "Global Challenges, Local Solutions — Connecting TVET Ecosystems Worldwide: the idea behind the conference and who it is for."
     file: "press/concept-note.pdf"
     size: "PDF · 810 KB"
   - title: "Agenda"  # "Calendar" until November 2026

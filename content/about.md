@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "Global Challenges, Local Solutions — Connecting TVET Ecosystems Worldwide: the concept note of the congress, in short and to download."
+description: "Global Challenges, Local Solutions — Connecting TVET Ecosystems Worldwide: the concept note of the conference, in short and to download."
 header_image: "images/conference-audience.jpg"
 weight: 1
 menus:
@@ -32,7 +32,7 @@ quote: "Implementation will always be local, but *the learning does not have to 
 concept_note:
   file: "press/concept-note.pdf"
   image: "images/concept-note-cover.jpg"
-  alt: "The cover of the concept note: the bay of San Sebastian under the title of the congress"
+  alt: "The cover of the concept note: the bay of San Sebastian under the title of the conference"
   button: "Download the concept note"
   meta: "PDF · 2 pages · 810 KB"
   read: "Or read it on this page"
