@@ -15,6 +15,8 @@ morning:
   options:
     - title: "Visit to Companies"
       stack: true  # one company per row, the box as tall as the other option (layouts/day.html)
+      # The companies will be published later (asked in December 2026): while `centres_soon` is set, the list below is not shown, only the option's title, the box left empty as tall as the other option (a text there can be given instead of true; none, as asked). Delete the line to show the companies again (HIDDEN.md).
+      centres_soon: true
       # The companies to visit, from the organisers (November 2026), in place of the 2026 list: name, a link to its website (`url`), its logo (`logo`, from its own website, November 2026) and where it is (`location`, from the address on its own website), made monochrome in UNEVOC azure with no background (the darkest colour solid, the other paler), as the schools on 11 May
       centres:
         - name: "Viralgen"

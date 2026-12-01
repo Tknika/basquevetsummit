@@ -32,3 +32,7 @@ The 2027 programme is unknown, so the morning shows only registration, the coffe
 ## 6. The press kit card in the press area (hidden November 2026)
 
 The press kit will be published later, so its card is left out of the downloads (`hidden: true` on it in `content/press-area.md`; the `press-cards` shortcode skips it and shows the other two in two columns). The PDF itself stays published at `press/press-kit.pdf`, so a direct link to it still works. Delete `hidden: true` to show the card again, and remove its `pending: true` once the press kit is final.
+
+## 7. The companies of Visit to Companies on 13 May (hidden December 2026)
+
+The companies will be published later. The option keeps its title, and in place of the four companies it shows nothing (`centres_soon: true` in `content/programme/13-may.md`; a text instead of true would be shown centred), its box as tall as the Project Dissemination Day next to it, so the two options stay level. The companies (names, links, logos and locations) are still in the front matter: delete the `centres_soon` line to show them again.
