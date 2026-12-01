@@ -1,5 +1,6 @@
 ---
 title: "12 May"
+description: "12 May 2027: the conference “Global Challenges, Local Solutions — Connecting TVET Ecosystems Worldwide” at the Kursaal, Donostia · San Sebastian."  # the text under the title in search results (written for the launch, December 2026)
 header_image: "images/kursaal-facade-1200.jpg"
 weight: 2
 weekday: "Wednesday"

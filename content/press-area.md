@@ -1,5 +1,6 @@
 ---
 title: "Press area"
+description: "Download the concept note and the agenda of the UNESCO-UNEVOC Anniversary Conference 2027, and contact the media team for interviews or photos."  # the text under the title in search results (written for the launch, December 2026)
 header_image: "images/kursaal-sky-pale-1200.jpg"
 weight: 5
 menus: main

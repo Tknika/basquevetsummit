@@ -1,5 +1,6 @@
 ---
 title: "Practical information"
+description: "Getting to the Kursaal and Tabakalera in San Sebastian by plane, train, bus, metro or on foot, and where to stay for the conference, 11-13 May 2027."  # the text under the title in search results (written for the launch, December 2026)
 # Photo: Ultrash Ricco on Unsplash, resized from ultrash-ricco-8KCquMrFEPg-unsplash.jpg (original in _originals/)
 header_image: "images/la-concha.jpg"
 weight: 6

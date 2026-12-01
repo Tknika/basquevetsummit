@@ -8,8 +8,8 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   description = "Celebrating 25 Years of UNESCO-UNEVOC and 10 Years of Tknika as a UNEVOC Centre. 11-13 May 2027, Donostia · San Sebastian."
-  # Asks search engines not to index the site. Set to false when the real content is published.
-  noindex = true
+  # Asks search engines not to index the site (true while it was a placeholder). False since the launch, December 2026.
+  noindex = false
   # The yearly event this one belongs to, shown above the title on the home and on About, so that it reads as an annual event (asked in November 2026).
   summit = "Basque VET Annual Summit 2027"
   # subtitle: a line under the title on the home (_partials/home-hero.html); "Basque UNEVOC Week" was removed in November 2026, as asked.

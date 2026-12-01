@@ -1,0 +1,5 @@
+{{- /* robots.txt (enableRobotsTXT in hugo.toml): every page open to search engines, and where the sitemap is, so they find all the inner pages (added at the launch, December 2026). Pages are kept out of search with `noindex` (params, or a page's front matter), not here. */ -}}
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}

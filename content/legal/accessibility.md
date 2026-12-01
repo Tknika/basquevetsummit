@@ -1,5 +1,6 @@
 ---
 title: "Accessibility"
+description: "Accessibility statement of the UNESCO-UNEVOC Anniversary Conference 2027 website, under Spanish Royal Decree 1112/2018."  # the text under the title in search results (written for the launch, December 2026)
 weight: 4
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Legal notice"
+description: "Legal notice: the owner of the UNESCO-UNEVOC Anniversary Conference 2027 website, Tknika, and the conditions for its use."  # the text under the title in search results (written for the launch, December 2026)
 weight: 1
 ---
 

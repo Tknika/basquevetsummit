@@ -1,5 +1,6 @@
 ---
 title: "11 May"
+description: "11 May 2027: networking in six VET schools or a visit to Tknika projects in the morning; running or a guided tour of San Sebastian in the afternoon."  # the text under the title in search results (written for the launch, December 2026)
 # Tknika's immersive space, people around its interactive tables (from the organisers, November 2026; original in _originals/tknika-immersive-space.jpg)
 header_image: "images/tknika-immersive-space.jpg"
 weight: 1

@@ -1,5 +1,6 @@
 ---
 title: "Programme"
+description: "Three days in Donostia · San Sebastian, 11-13 May 2027: visits to VET schools, Tknika and companies, the conference at the Kursaal, and the Student Hub."  # the text under the title in search results (written for the launch, December 2026)
 # No "Pending" band any more: the last pending morning, 12 May's, was unmarked in November 2026, as asked (_partials/pending.html shows one when `pending` is set)
 header_image: "images/tknika-auditorium-tv.jpg"
 weight: 2

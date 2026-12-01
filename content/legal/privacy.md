@@ -1,5 +1,6 @@
 ---
 title: "Privacy"
+description: "Privacy policy: this website collects no personal data and uses no cookies, analytics or tracking tools."  # the text under the title in search results (written for the launch, December 2026)
 weight: 2
 ---
 

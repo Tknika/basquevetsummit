@@ -13,6 +13,14 @@
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:locale" content="{{ site.Language.Lang }}">
+{{- /* The image shown when a page is shared (LinkedIn, WhatsApp…): on every page, the home's main photo, the Kursaal against the sky (`sky` and `alt` in content/_index.md), in its 1200-pixel copy (added at the launch, December 2026) */}}
+{{ with site.Home.Params.sky }}
+<meta property="og:image" content="{{ printf "images/%s-1200.jpg" . | absURL }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="795">
+{{ with site.Home.Params.alt }}<meta property="og:image:alt" content="{{ . }}">{{ end }}
+<meta name="twitter:card" content="summary_large_image">
+{{ end }}
 
 {{- /* The leaning cube of the Kursaal. favicon.svg is the source; the ICO and PNG copies, drawn from it, are for browsers that do not show SVG icons. */}}
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="16x16 32x32 48x48">

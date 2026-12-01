@@ -1,5 +1,6 @@
 ---
 title: "Student Hub 2027"
+description: "Two international programmes alongside the conference: a skills competition for VET students and an Erasmus+ Blended Intensive Programme."  # the text under the title in search results (written for the launch, December 2026)
 # The 2027 programmes arrived in November 2026 (two Word files from the organisers, "…_WEB ORRIRAKO"), so the "Pending" band is gone;
 # each programme keeps its own note that it is preliminary (`footnote`).
 aliases: ["/youth-camp/"]

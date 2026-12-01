@@ -1,5 +1,6 @@
 ---
 title: "13 May"
+description: "13 May 2027: a visit to companies or the Project Dissemination Day at Tabakalera, then an optional guided visit and dinner at a traditional cider house."  # the text under the title in search results (written for the launch, December 2026)
 # A frame of the round tables with the views of Bilbao behind, from the organisers' video (November 2026; _originals/dissemination-day.mp4)
 header_image: "images/round-tables-bilbao.jpg"
 weight: 3
