@@ -89,7 +89,7 @@ formats:
 cta:
   text: "Be part of a week of international dialogue, school networking, company visits, peer-led workshops, and student contributions on Technical and Vocational Education and Training."
   button: "Register"
-  url: ""
+  url: "https://galdetegiak.tknika.eus/index.php/471128?lang=en"  # the same form as "Propose a workshop" on the home (asked in December 2026)
 full_text: "Read the full concept note"
 ---
 
