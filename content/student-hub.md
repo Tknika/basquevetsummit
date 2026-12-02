@@ -142,7 +142,7 @@ tracks:
         text: "Participation in the UNESCO-UNEVOC international conference. In the morning, students will attend the plenary session, gaining insights into global challenges and international perspectives on Technical and Vocational Education and Training (TVET). In the afternoon, they will take part in thematic workshops, providing opportunities for dialogue, active participation and the exchange of ideas on different topics addressed by the conference."
       - weekday: "Thursday"
         number: "13"
-        place: "Arrasate-Mondragón (to be confirmed)"
+        place: "Arrasate-Mondragón"
         title: "Democracy in the Workplace"
         text: "Exploring the cooperative business model as a practical example of democratic governance, active participation, shared decision-making and social responsibility in the professional environment."
       - weekday: "Friday"
