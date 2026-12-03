@@ -53,7 +53,7 @@ tracks:
         - "CIFP Politécnico Easo Politeknikoa LHII"
         - "IES Xabier Zubiri-Manteo BHI"
         - "CIFP Don Bosco LHII"
-        - "CIFP Usurbil LHII"
+        - "CIFP Zubieta LHII"
     days:
       - weekday: "Monday"
         number: "10"
@@ -90,7 +90,7 @@ tracks:
     info:
       - { label: "Programme", value: "International VET Skills Competition" }
       - { label: "Organiser", value: "Vice-Ministry of Vocational Education and Training of the Basque Government" }
-      - { label: "Hosting institutions", value: "CIFP Politécnico Easo Politeknikoa LHII, IES Xabier Zubiri-Manteo BHI, CIFP Don Bosco LHII and CIFP Usurbil LHII" }
+      - { label: "Hosting institutions", value: "CIFP Politécnico Easo Politeknikoa LHII, IES Xabier Zubiri-Manteo BHI, CIFP Don Bosco LHII and CIFP Zubieta LHII" }
       - { label: "Participants", value: "VET students from the Basque Country and other European countries (EQF Level 4)" }
       - { label: "Competition format", value: "Four parallel competitions in international teams of 3–4 students" }
       - { label: "Competition areas", value: "Four vocational specialisations, each hosted by a different VET institution" }

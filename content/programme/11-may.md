@@ -26,11 +26,12 @@ morning:
           # The address and the logo come from Tolosaldea's page on ataria.eus: its own site could not be reached in November 2026
           url: "https://tolosaldealh.eus"
           logo: "images/logo-centre-tolosaldea.png"
-        - name: "CIFP Usurbil LHII"
+        - name: "CIFP Zubieta LHII"
           focus: "Centre of Excellence in Energy"
           text: "Energy, energy efficiency, building services engineering, maintenance and sustainability. Discover a wide range of vocational training programmes focused on energy technologies, energy efficiency, the energy transition and smart installations."
+          # Formerly CIFP Usurbil LHII; renamed Zubieta Lanbide Eskola (asked in December 2026), its logo from the organisers (original in _originals/logo-zubieta.png). Its website is still lhusurbil.eus
           url: "https://www.lhusurbil.eus"
-          logo: "images/logo-centre-usurbil.png"
+          logo: "images/logo-centre-zubieta.png"
         - name: "CIFP Easo LHII"
           focus: "Centre of Excellence in Social Economy and Care Services"
           text: "Healthcare, physical activity, electrical engineering, mechanical manufacturing, woodworking and sociocultural services. Discover a wide range of vocational training programmes linked to the industrial, healthcare and social sectors."
